@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this starter kit in your teaching or research, please cite it as below."
+title: "Agentic AI Case Study Development Starter Kit"
+type: software
+authors:
+  - family-names: "Ulstrup"
+    given-names: "Leif"
+version: "4.5.0"
+date-released: "2026-08-28"
+url: "https://github.com/leifulstrup/Agentic-AI-Case-Study-Development-Starter-Kit"
+repository-code: "https://github.com/leifulstrup/Agentic-AI-Case-Study-Development-Starter-Kit"
+license: MIT
+abstract: >-
+  A GitHub template for developing business school MBA case studies from digital
+  sources using agentic AI tools, with a verification-first workflow:
+  source quality tiers, go/no-go assessment gates, verification-debt
+  tracking, and seven automated quality checks. Developed for ITEC-617 at
+  American University's Kogod School of Business.
+keywords:
+  - case method
+  - business education
+  - agentic AI
+  - verification
+  - MBA teaching

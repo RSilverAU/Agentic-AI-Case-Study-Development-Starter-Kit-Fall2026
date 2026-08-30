@@ -61,20 +61,84 @@ Evaluate the source materials in `sources/` and produce a Source Assessment Repo
    - **YELLOW** (score 3): Adequate but would benefit from more sources
    - **RED** (score 1-2): Insufficient, must improve before writing
 
-7. **Check minimum viable source gate**:
+   **Then compute the independence ratio and apply it as a cap on the overall
+   gate.** Independence is not a fifth dimension to be averaged with the others —
+   it is a ceiling on what the average is allowed to conclude:
+
+   ```
+   independent_share = INDEPENDENT sources / total citable sources
+   ```
+
+   | independent_share | Overall gate may not exceed |
+   |-------------------|-----------------------------|
+   | 0 | **RED** — blocking, regardless of count |
+   | below 1/5 (20%) | **RED** |
+   | 1/5 to 1/3 | **YELLOW** — the outcome/impact layer stays blocked |
+   | above 1/3 | no cap; the dimension average stands |
+
+   State the computed share and the cap it triggers as a line in the report, even
+   when no cap binds. **A base can be deep and one-sided at the same time, and the
+   dimension average cannot see the difference.** Depth and Completeness both reward
+   volume, so a subject who publishes prolifically about themselves scores high on
+   two of four dimensions and pulls the average to YELLOW while Reliability is RED
+   and the base is four-fifths their own material. That case occurred: 33 sources,
+   about 82% self and company, correctly described in prose as one-sided — and it
+   passed, because describing is not gating.
+
+   **Two failure modes, not one.** A thin base fails for scarcity: few sources, RED
+   on Breadth and Completeness, obvious. A one-sided base fails for concentration:
+   many sources, high Depth, and no independent check on any factual claim. The
+   second looks like progress and is the harder one to catch, so it needs the
+   arithmetic rather than the judgment.
+
+   **Separate the two kinds of claim before deciding what the cap blocks.** Self and
+   company sources are legitimate evidence of *what the subject thinks* — the
+   narrative of reasoning, the decisions, the stated strategy. They are not evidence
+   of *outcomes, market facts, or firm scale*. A capped YELLOW may proceed with the
+   reasoning narrative while the outcome layer stays blocked; say which is which.
+
+7. **Check source integrity** (processing status and independence — do this before the gates):
+
+   **Processing check.** For every T1 source, scan the document for evidence of how the text was produced:
+   - Editorial notes: "edited for clarity and length", "condensed", "lightly edited", "excerpts from"
+   - ASR artifacts: no speaker labels, no sentence punctuation, run-on paragraphs, garbled proper nouns and technical terms
+   - PDF extraction artifacts: column bleed, header/footer intrusion
+
+   A source that is EDITED or ASR remains T1 for *access*, but **cannot support verbatim quotation**. Flag each one explicitly:
+   ```
+   ⚠ {source} is an {edited transcript / uncorrected ASR transcript}. It is T1 for access,
+   but quotations from it must not be presented as verbatim. Use indirect speech, or quote
+   with an explicit note about the source's processing status.
+   ```
+   Downgrade the **Reliability** score by at least one point if more than one T1 source carrying quotations is EDITED or ASR without audio available for adjudication.
+
+   **Independence check.** For each source, establish who produced it and what they gain. Look for sponsor reads, disclosure statements, author affiliation, and whether the producer sells services related to the subject. Classify INDEPENDENT / INTERESTED / COMPANY / UNKNOWN and name the specific interest.
+
+   Report:
+   ```
+   | Source | Tier | Independence | Specific interest | Processing |
+   ```
+   If no source is INDEPENDENT, that is a blocking gap regardless of how many sources exist — say so.
+
+   **Presence is not proportion.** One independent source among forty clears a
+   floor-of-one test as easily as one among three, and the floor was the only
+   independence rule this gate applied for several versions. Report the computed
+   `independent_share` (step 6) alongside the raw count, and apply its cap.
+
+8. **Check minimum viable source gate**:
    - At least 1 T1 primary source with protagonist's voice (interview, podcast, keynote)
    - At least 1 T1 financial source (10-K, earnings, investor presentation)
    - At least 2 news/industry sources from different publications
    - If any minimum not met, flag as blocking gap
 
-8. **Early bias detection**:
+9. **Early bias detection**:
    - Count sources by origin: company-generated vs. independent
    - If >50% from single perspective (e.g., all company PR), flag bias risk
    - Note missing perspectives: employee, customer, critic, regulator, competitor
 
-9. **Identify gaps**: For each dimension scoring below 4, list specific types of sources that would improve the score, with concrete search suggestions.
+10. **Identify gaps**: For each dimension scoring below 4, list specific types of sources that would improve the score, with concrete search suggestions.
 
-10. **Generate report**:
+11. **Generate report**:
 
 ```
 # Source Assessment Report
@@ -110,6 +174,15 @@ Case: [company_name] — [topic]
 | Reliability | X/5 | GREEN/YELLOW/RED | [one-line summary] |
 | Completeness | X/5 | GREEN/YELLOW/RED | [one-line summary] |
 | **Overall** | **X/5** | **[gate]** | |
+
+## Source Integrity
+
+| Source | Tier | Independence | Specific interest | Processing |
+|--------|------|--------------|-------------------|------------|
+
+- Independent sources: X of Y — **independent_share = Z%**, cap: [RED / YELLOW / none]
+- Sources that cannot support verbatim quotation (EDITED/ASR): X — [list]
+- **Integrity flags**: [any source whose independence or processing was missed by earlier registration]
 
 ## Minimum Viable Source Check
 

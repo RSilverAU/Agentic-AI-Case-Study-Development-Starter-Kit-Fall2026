@@ -159,7 +159,7 @@ whisper audio_file.mp3 --model medium --output_format txt
 [Source]_[Speaker/Topic]_[Type].[ext]
 
 Examples:
-- McKinsey_Waldron_Interview.pdf
+- Analyst_Interview_Protagonist.pdf
 - Bloomberg_Dimon_Interview.txt
 - CNBC_JPMorgan_AI_Blueprint.pdf
 - JPMorgan_Q3_2025_Earnings.pdf
@@ -180,7 +180,7 @@ sources/
 │   ├── CNBC_JPMorgan_AI_Blueprint.pdf
 │   └── WSJ_AI_Banking_Analysis.pdf
 ├── reports/               # Analyst/industry reports
-│   └── McKinsey_Waldron_Interview.pdf
+│   └── Analyst_Interview_Protagonist.pdf
 └── Source_Links.md        # URLs and references
 ```
 
@@ -382,6 +382,13 @@ Case studies for classroom use generally qualify as fair use when:
 - Don't claim quotes that aren't in sources
 - Don't fabricate or composite quotes
 - Don't use confidential/leaked documents without permission
+
+### Protecting Yourself and Your Sources
+
+- **Keep your case repo private during development.** A private repo containing copied articles for personal research is a very different situation from a public repo redistributing them. This is why the README says to create your repository as Private.
+- **Prefer links + excerpts for T2 sources.** For paywalled or licensed content, store the citation, the URL, and the short excerpts you actually need — not the full text.
+- **Educational fair use is narrower than most people assume.** It is a case-by-case balancing test, not a blanket exemption for classroom use. When in doubt, excerpt less, link more, and ask your institution's library — most universities have copyright guidance staff for exactly this question.
+- **Before making any case repo public**, re-review `sources/` and remove or reduce any full-text copies you don't have rights to redistribute.
 
 ---
 
