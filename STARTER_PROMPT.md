@@ -1,6 +1,12 @@
 # Starter Prompt
 
-**This prompt is for chat tools** (ChatGPT, Claude.ai, Gemini). If you're using **Claude Code** or **VS Code with GitHub Copilot**, you don't need this file — those tools can read your files directly. Just say *"Help me develop my case study"*.
+> ⚠️ **Last resort — not the recommended path for this assignment.**
+> Use this file only if you cannot use Claude Cowork, Claude Code, or VS Code with GitHub Copilot.
+> Those tools can read your files directly and will give you a much better experience.
+
+**If you're using Claude Cowork, Claude Code, or VS Code with GitHub Copilot**, you don't need this file. Just open your case study folder and say *"Help me develop my case study"*.
+
+**If you have no other option**, this prompt works with any chat-based AI tool (ChatGPT, Gemini, or Claude.ai in a browser tab). You'll need to manually copy-paste your source materials into the conversation.
 
 ---
 

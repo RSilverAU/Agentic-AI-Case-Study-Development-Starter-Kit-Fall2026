@@ -89,7 +89,6 @@ A YELLOW rating means you can start writing but should expect to loop back for m
 
 Create the three required documents **in this order**. Each builds on the previous ones — do not skip ahead.
 
-> **Note**: The full starter kit supports a fourth document (Teaching Note). This assignment requires only three: Additional Sources, Main Case, and Technical Supplement. You do not need to produce the Teaching Note.
 
 | Order | Document             | Prerequisites                  | Length            |
 | ----- | -------------------- | ------------------------------ | ----------------- |
@@ -128,7 +127,7 @@ Before moving from one document to the next, check that no claims in the complet
 
 ## Phase 4: Targeted Edits
 
-After completing all three documents, review them together for consistency and precision:
+After completing all four documents, review them together for consistency and precision:
 
 - **Cross-document consistency**: Do the same numbers appear everywhere — same revenue figure in Main Case and Technical Supplement?
 - **Quote accuracy**: Are all quotes exact and properly attributed to a named source and date?
@@ -149,7 +148,7 @@ The verification suite checks:
 | -------------------------- | -------------------------------------------------------------- |
 | Quote traceability         | Every quote traced back to a dated, named source               |
 | Data point attribution     | Every number attributed to a specific document                 |
-| Cross-document consistency | Same figures used throughout all three documents               |
+| Cross-document consistency | Same figures used throughout all four documents               |
 | Financial arithmetic       | Stated percentages and totals verified against underlying data |
 | Narrative accuracy         | Case story consistent with what sources actually report        |
 | Source balance             | Multiple perspectives represented; no single-source narrative  |

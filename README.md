@@ -2,10 +2,9 @@
 
 A starter kit for creating Harvard Business School (HBS)-style MBA case studies from digital sources, guided by AI.
 
-[![Template Version](https://img.shields.io/badge/template-v3.1.2-blue)](TEMPLATE_VERSION)
+[![Template Version](https://img.shields.io/badge/template-v4.5.0-blue)](TEMPLATE_VERSION)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 
-> **REVISED — March 2026**: Claude Cowork is now the **recommended path** for this assignment — no terminal, no extensions, no Git knowledge required. See [QUICKSTART-CLAUDE-COWORK.md](QUICKSTART-CLAUDE-COWORK.md) to get started. Students who already use Claude Code or VS Code + Copilot can continue with those paths using the alternative quickstarts below. This is a forked and updated version of Professor Leif Ulstrup's original repository found here: https://github.com/leifulstrup/Agentic-AI-Case-Study-Development-Starter-Kit.
 
 ---
 
@@ -20,9 +19,9 @@ This repository is a **GitHub template** that gives you everything you need to d
 | **Main Case**            | Protagonist-centered narrative with strategic tension  | 1,500–3,000 words     |
 | **Additional Sources**   | Raw materials, bibliography, timeline, exhibits        | 3,000–5,000 words     |
 | **Technical Supplement** | Industry context, frameworks, glossary                 | 500–1,500 words       |
+| **Teaching Note**        | Instructor guide: discussion plan, analysis, key takeaways | 1,000–1,500 words  |
 | **ai-usage-log.md**      | Running log of AI tool usage, prompts, and corrections | Maintained throughout |
 
-> **Note**: The full starter kit supports a fourth document (Teaching Note). This assignment does not require it — focus on the three documents above.
 
 ---
 

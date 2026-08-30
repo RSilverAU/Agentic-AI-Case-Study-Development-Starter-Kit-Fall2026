@@ -90,7 +90,7 @@ documents:
     main_case: 2500
     supplement: 1500
     teaching_note: 1500
-    additional_sources: 2000
+    additional_sources: 3000
 
   # Classroom session length in minutes (typical: 75-90)
   session_length_minutes: 80

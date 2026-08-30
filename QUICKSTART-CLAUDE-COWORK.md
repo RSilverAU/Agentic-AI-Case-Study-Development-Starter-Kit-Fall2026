@@ -26,7 +26,7 @@ You do **not** need VS Code, Claude Code, a terminal, or GitHub Education for th
 
 ## Step 1: Create Your Repository from the Template
 
-1. Go to [github.com/RSilverAU/Agentic-AI-Case-Study-Development-Starter-Kit-20260322](https://github.com/RSilverAU/Agentic-AI-Case-Study-Development-Starter-Kit-20260322) *(use the link provided in your course materials)*.
+1. Go to the template repository using the link on the **Canvas page for this assignment** (under Assignment Details or the provided link).
 2. Click the green **"Use this template"** button near the top right.
 3. Select **"Create a new repository"**.
 4. Name your repo something like `acme-dt-case-study` (use your company name).
@@ -219,7 +219,7 @@ Then export each document from your word processor or markdown editor to PDF. Sa
 4. Click **Change repository visibility → Make public**.
 5. Confirm.
 
-**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your three case documents (Main Case, Technical Supplement, and Additional Sources — combined into one PDF or separate files), and a link to your public GitHub repository.
+**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your four case documents (Main Case, Technical Supplement, Additional Sources, and Teaching Note — combined into one PDF or separate files), and a link to your public GitHub repository.
 
 ---
 
