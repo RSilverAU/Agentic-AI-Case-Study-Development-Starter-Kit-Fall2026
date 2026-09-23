@@ -8,20 +8,23 @@ A starter kit for creating Harvard Business School (HBS)-style MBA case studies 
 
 ---
 
+
+> **Start here:** The **Assignment Instructions PDF** on Canvas defines what you must produce and how it is graded. If anything in this repository conflicts with it, the PDF governs. This README orients you to the repository and helps you choose a tool path; your quickstart covers the step-by-step mechanics.
+
 ## What This Is
 
 This repository is a **GitHub template** that gives you everything you need to develop a professional business school case study. You gather source materials (interviews, articles, financial reports), and AI guides you through the entire process — from assessing your sources to writing and verifying your case study package.
 
 ### What You Will Produce
 
-| Document                 | Purpose                                                | Length                |
-| ------------------------ | ------------------------------------------------------ | --------------------- |
-| **Main Case**            | Protagonist-centered narrative with strategic tension  | 1,500–3,000 words     |
-| **Additional Sources**   | Raw materials, bibliography, timeline, exhibits        | 3,000–5,000 words     |
-| **Technical Supplement** | Industry context, frameworks, glossary                 | 500–1,500 words       |
-| **Teaching Note**        | Instructor guide: discussion plan, analysis, key takeaways | 1,000–1,500 words  |
-| **ai-usage-log.md**      | Running log of AI tool usage, prompts, and corrections | Maintained throughout |
-
+| Document                   | Purpose                                                                              | Length                     |
+| -------------------------- | ------------------------------------------------------------------------------------ | -------------------------- |
+| **Main Case**              | Protagonist-centered narrative with strategic tension                                | 1,500–3,000 words          |
+| **Additional Sources**     | Raw materials, bibliography, timeline, exhibits                                      | 3,000–5,000 words          |
+| **Technical Supplement**   | Industry context, frameworks, glossary                                               | 500–1,500 words            |
+| **Teaching Note**          | *Optional, not required.* Instructor guide: discussion plan, analysis, key takeaways | 1,000–1,500 words          |
+| **ai-usage-log.md**        | Running log of AI tool usage, prompts, and corrections                               | Maintained throughout      |
+| **VERIFICATION_PLEDGE.md** | Self-assessment of your verification work (required)                                 | Complete before submitting |
 
 ---
 
@@ -41,7 +44,7 @@ What you need for the Cowork path:
 
 ## Alternative Paths
 
-Students who already have Claude Code or VS Code + GitHub Copilot configured can use those tools instead. All three paths produce the same outputs and work with the same repository structure.
+Students who already have Claude Code or VS Code + GitHub Copilot configured can use those tools instead. Chat tools (ChatGPT, Claude.ai, Gemini) are also allowed as a last resort. All paths produce the same outputs, use the same repository structure, and are graded the same way.
 
 | Feature                | **Claude Cowork** ⭐                                        | Claude Code                                            | VS Code + Copilot                              | Other Chat Tools                       |
 | ---------------------- | ---------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------- | -------------------------------------- |
@@ -99,11 +102,13 @@ Note: Without Git, you will not have version history and cannot push to GitHub f
 
 - **Claude Code** → [QUICKSTART-CLAUDE-CODE.md](QUICKSTART-CLAUDE-CODE.md)
 - **VS Code + GitHub Copilot** → [QUICKSTART-COPILOT.md](QUICKSTART-COPILOT.md)
-- **Chat tools (ChatGPT, Claude.ai, Gemini)** → Open [STARTER_PROMPT.md](STARTER_PROMPT.md), copy the prompt inside, and paste it into your chat tool. Note: chat tools cannot read files on your computer directly — this path requires more manual effort and is a last resort.
+- **Chat tools (ChatGPT, Claude.ai, Gemini)** → Open [STARTER_PROMPT.md](STARTER_PROMPT.md), copy the prompt inside, and paste it into your chat tool. Note: chat tools cannot read or edit files on your computer — you will copy content between the chat and your repository by hand, update `ai-usage-log.md` yourself at the end of each session, and commit your work with GitHub Desktop. This path requires more manual effort and is a last resort.
 
-Your quickstart covers everything from here: configuring your case, gathering sources, writing all three documents, verifying your work, and submitting.
+Your quickstart covers the mechanics from here: configuring your case, gathering sources, writing the three required documents (plus the optional Teaching Note), verifying your work, and exporting. The Assignment Instructions PDF defines what each document must include.
 
-*<mark>**NOTE**: </mark>More guidance on the process you can take to build the case can be found in [WORKFLOW.md](WORKFLOW.MD).*
+**Before you start drafting**, read [READING_A_CASE.md](READING_A_CASE.md) (required, about 10 minutes).
+
+*<mark>**NOTE**: </mark>More guidance on the process you can take to build the case can be found in [WORKFLOW.md](WORKFLOW.md).*
 
 ---
 
@@ -138,11 +143,13 @@ Check your progress anytime: `/check-status` (Claude Code) or *"What's the curre
 | `QUICKSTART-COPILOT.md`           | Alternative: Full setup and workflow guide for VS Code + Copilot users                                                                                                  |
 | `STARTER_PROMPT.md`               | Prompt for chat tools (ChatGPT, Claude.ai, Gemini) only                                                                                                                 |
 | `WORKFLOW.md`                     | Detailed phase-by-phase workflow reference                                                                                                                              |
+| `READING_A_CASE.md`               | **Required reading before drafting**: what makes an effective business school case                                                                                      |
+| `VERIFICATION_PLEDGE.md`          | **Required**: verification self-assessment, completed and committed before submitting                                                                                   |
 | `case-config.yaml`                | Central configuration (auto-written by setup)                                                                                                                           |
 | `verification-debt.yaml`          | Tracks unverified AI-generated claims                                                                                                                                   |
 | `sources/`                        | Your research materials                                                                                                                                                 |
 | `sources/Source_Registry.md`      | Source catalog with quality tiers                                                                                                                                       |
-| `case-study/`                     | Where your three case documents will live                                                                                                                               |
+| `case-study/`                     | Where your three required case documents (and optional Teaching Note) will live                                                                                         |
 | `exports/`                        | PDF exports for submission                                                                                                                                              |
 | `ai-usage-log.md`                 | Running log of AI usage (required deliverable — contributes directly to the AI Tool Usage & Process and Verification rubric dimensions described in the Assignment PDF) |
 | `templates/`                      | Detailed prompts, QA workflows, source guides                                                                                                                           |
@@ -159,6 +166,8 @@ Check your progress anytime: `/check-status` (Claude Code) or *"What's the curre
 **Claude Code users**: Use `/slash-commands` as listed.
 
 **VS Code + Copilot users**: Ask in natural language in Agent Mode.
+
+**Chat-tool users**: Skills are not available; follow the prompt in [STARTER_PROMPT.md](STARTER_PROMPT.md).
 
 | Command                | Cowork plain English                     | Purpose                     |
 | ---------------------- | ---------------------------------------- | --------------------------- |
@@ -183,7 +192,9 @@ Before submitting, make your GitHub repository **public**:
 1. Go to your repo on [github.com](https://github.com/).
 2. Click **Settings → scroll to Danger Zone → Change visibility → Make public**.
 
-Then follow the submission instructions on the Canvas assignment page for the complete list of deliverables, file naming requirements, and upload steps.
+Before submitting, also complete `VERIFICATION_PLEDGE.md` and commit it.
+
+For the complete list of deliverables and how they are graded, see the **Assignment Instructions PDF**. For file naming and upload steps, see the **Canvas assignment page**.
 
 ---
 
@@ -212,4 +223,4 @@ This methodology was developed through the creation of MBA case studies for ITEC
 
 ---
 
-*Template Version: 3.1.2*
+*Template Version: 4.5.0*
