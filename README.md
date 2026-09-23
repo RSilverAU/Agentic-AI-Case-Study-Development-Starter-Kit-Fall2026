@@ -219,7 +219,7 @@ Still stuck? Ask your instructor or TA for help.
 
 ## Acknowledgments
 
-This methodology was developed through the creation of MBA case studies for ITEC-617 at American University's Kogod School of Business, Spring 2026.
+This methodology was developed through the creation of MBA case studies for ITEC-617 at American University's Kogod School of Business, originally in Spring 2026 with ongoing updates for subsequent semesters.
 
 ---
 
