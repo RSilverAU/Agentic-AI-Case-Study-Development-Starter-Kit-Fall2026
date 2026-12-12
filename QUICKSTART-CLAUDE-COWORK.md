@@ -104,15 +104,15 @@ Claude writes the configuration to `case-config.yaml` automatically. This file i
 
 Then tell Claude the Teaching Note is optional.** The starter kit treats the Teaching Note as required unless you tell it otherwise. This assignment requires three documents. After setup finishes, say:
 
-> **"Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only."**
+> "Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only."
 
-**Skip this if you plan to write a Teaching Note. Claude's status dashboard may still show "Teaching Note: not started"; ignore it.**
+Skip this if you plan to write a Teaching Note. Claude's status dashboard may still show "Teaching Note: not started"; ignore it.**
 
-**If you already know your company and just want to jump in**, you can say:
+If you already know your company and just want to jump in**, you can say:
 
 > *"I'm doing a case study on [Company]'s [initiative]. The protagonist is [Name], [Title]. Please configure my case and then help me assess my source readiness. Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000."*
 
-**Then give Claude the Teaching Note prompt above.**
+Then give Claude the Teaching Note prompt above.
 ---
 
 ## Step 6: Add Your Research Sources
