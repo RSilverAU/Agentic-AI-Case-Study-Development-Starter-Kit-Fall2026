@@ -150,7 +150,7 @@ NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATI
 
 Create the three required documents **in this order**. Each builds on the previous.
 
-Note: The starter kit supports four documents (including a Teaching Note). This assignment requires three: Additional Sources, Main Case, and Technical Supplement. You do not need to produce the Teaching Note, which is optional.
+> **Note**: The starter kit supports four documents (including a Teaching Note). This assignment requires three: Additional Sources, Main Case, and Technical Supplement. You do not need to produce the Teaching Note.
 
 ### 7a. Additional Sources Document
 
