@@ -106,7 +106,7 @@ Then tell Claude the Teaching Note is optional. The starter kit treats the Teach
 
 > "Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only."
 
-Skip this if you plan to write a Teaching Note. Claude's status dashboard may still show "Teaching Note: not started"; ignore it.**
+Skip this if you plan to write a Teaching Note. Claude's status dashboard may still show "Teaching Note: not started"; ignore it.
 
 If you already know your company and just want to jump in, you can say:
 
