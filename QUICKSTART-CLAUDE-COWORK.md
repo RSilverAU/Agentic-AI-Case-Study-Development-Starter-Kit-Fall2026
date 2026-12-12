@@ -102,13 +102,13 @@ When Claude asks about length, answer:
 
 Claude writes the configuration to `case-config.yaml` automatically. This file is read by all subsequent steps, so you do not need to edit it manually.
 
-Then tell Claude the Teaching Note is optional.** The starter kit treats the Teaching Note as required unless you tell it otherwise. This assignment requires three documents. After setup finishes, say:
+Then tell Claude the Teaching Note is optional. The starter kit treats the Teaching Note as required unless you tell it otherwise. This assignment requires three documents. After setup finishes, say:
 
 > "Please set documents.required in case-config.yaml to additional_sources, main_case and supplement only."
 
 Skip this if you plan to write a Teaching Note. Claude's status dashboard may still show "Teaching Note: not started"; ignore it.**
 
-If you already know your company and just want to jump in**, you can say:
+If you already know your company and just want to jump in, you can say:
 
 > "I'm doing a case study on [Company]'s [initiative]. The protagonist is [Name], [Title]. Please configure my case and then help me assess my source readiness. Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000."
 
@@ -236,7 +236,7 @@ NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATI
 4. Click **Change repository visibility → Make public**.
 5. Confirm.
 
-**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your four case documents (Main Case, Technical Supplement, Additional Sources, and (Optionial) Teaching Note — combined into one PDF or separate files), and a link to your public GitHub repository.
+**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your three required case documents (Main Case, Technical Supplement, Additional Sources), and if you choose to submit it, the (Optional) Teaching Note — combined into one PDF or separate files), and a link to your public GitHub repository.
 
 ---
 
