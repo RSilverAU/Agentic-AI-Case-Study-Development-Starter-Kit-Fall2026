@@ -46,8 +46,8 @@ Cloning downloads your repository to your computer so Claude Cowork can access t
 3. Go to **File → Clone repository**.
 4. Find your newly created repo (it will appear in the list) and click it.
 5. Choose a **local path** — pick a folder that is **not** inside OneDrive, iCloud, or Dropbox. These sync services can interfere with how Cowork accesses files.
-   - **Windows example**: `C:\Users\YourName\Documents\CaseStudy\`
-   - **Mac example**: `/Users/YourName/Documents/CaseStudy/`
+   - **Windows example**: `C:\Users\YourName\CaseStudy\`
+   - **Mac example**: `/Users/YourName/CaseStudy/`
 6. Click **Clone**.
 
 GitHub Desktop downloads all the starter kit files to that local folder. You should see folders named `case-study/`, `sources/`, `exports/`, and files like `README.md` and `CLAUDE.md`.
@@ -66,7 +66,7 @@ Claude now has direct access to all your case study files. You are ready to begi
 
 ## Step 4: Start Your Running Log
 
-The assignment requires you to maintain an `ai-usage-log.md` file recording your AI tool usage throughout the project. Claude Cowork will maintain this automatically — but you need to start it at the beginning of every session.
+The assignment requires you to maintain an `ai-usage-log.md` file recording your AI tool usage throughout the project. Claude Cowork will maintain this automatically — but you need to start it at the beginning of every session. This file may not exist initially but Claude will create it the first time you prompt it to log.
 
 **Copy and paste this prompt at the start of every Cowork session:**
 
@@ -82,7 +82,7 @@ This produces the iterative, timestamped log the assignment requires and serves 
 
 ## Step 5: Configure Your Case Study
 
-*<mark>**NOTE**</mark>: Additional guidance on the process you can take to build the case can be found in [WORKFLOW.md](WORKFLOW.MD).*
+*<mark>**NOTE**</mark>: Additional guidance on the process you can take to build the case can be found in [WORKFLOW.md](WORKFLOW.md).*
 
 Tell Claude about your company and DT initiative. In the Cowork chat, say:
 
@@ -133,9 +133,11 @@ Claude will evaluate depth, breadth, and reliability, and give you a **go/no-go*
 
 ## Step 7: Write Your Case Study Documents
 
+NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATION_PLEDGE.md before you submit.
+
 Create the three required documents **in this order**. Each builds on the previous.
 
-> **Note**: The starter kit supports four documents (including a Teaching Note). This assignment requires three: Additional Sources, Main Case, and Technical Supplement. You do not need to produce the Teaching Note.
+> **Note**: The starter kit supports four documents (including a Teaching Note). This assignment requires three: Additional Sources, Main Case, and Technical Supplement. You do not need to produce the Teaching Note, which is optional.
 
 ### 7a. Additional Sources Document
 
@@ -211,6 +213,8 @@ Then export each document from your word processor or markdown editor to PDF. Sa
 
 ## Step 11: Make Your Repository Public and Submit
 
+NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATION_PLEDGE.md before you submit.
+
 **Make your repo public** (required for submission):
 
 1. Go to your repository on [github.com](https://github.com/).
@@ -219,7 +223,7 @@ Then export each document from your word processor or markdown editor to PDF. Sa
 4. Click **Change repository visibility → Make public**.
 5. Confirm.
 
-**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your four case documents (Main Case, Technical Supplement, Additional Sources, and Teaching Note — combined into one PDF or separate files), and a link to your public GitHub repository.
+**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your four case documents (Main Case, Technical Supplement, Additional Sources, and (Optionial) Teaching Note — combined into one PDF or separate files), and a link to your public GitHub repository.
 
 ---
 
