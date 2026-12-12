@@ -110,9 +110,10 @@ Skip this if you plan to write a Teaching Note. Claude's status dashboard may st
 
 If you already know your company and just want to jump in**, you can say:
 
-> *"I'm doing a case study on [Company]'s [initiative]. The protagonist is [Name], [Title]. Please configure my case and then help me assess my source readiness. Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000."*
+> "I'm doing a case study on [Company]'s [initiative]. The protagonist is [Name], [Title]. Please configure my case and then help me assess my source readiness. Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000."
 
 Then give Claude the Teaching Note prompt above.
+
 ---
 
 ## Step 6: Add Your Research Sources
