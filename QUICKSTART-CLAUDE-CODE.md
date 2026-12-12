@@ -63,7 +63,7 @@ Claude Code reads `CLAUDE.md` automatically and loads the project context. It al
 
 ## Step 4: Start Your Running Log
 
-The assignment requires you to maintain an `ai-usage-log.md` file recording your AI tool usage throughout the project. Start it at the beginning of every session.
+The assignment requires you to maintain an `ai-usage-log.md` file recording your AI tool usage throughout the project. Start it at the beginning of every session. This file may not exist initially but Claude will create it the first time you prompt it to log.
 
 **Copy and paste this prompt at the start of every Claude Code session:**
 
