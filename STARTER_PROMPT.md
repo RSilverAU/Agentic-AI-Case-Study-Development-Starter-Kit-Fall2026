@@ -1,4 +1,4 @@
-Starter Prompt
+#Starter Prompt
 
 > ⚠️ **Last resort — not the recommended path for this assignment.**
 > Use this file only if you cannot use Claude Cowork, Claude Code, or VS Code with GitHub Copilot.
