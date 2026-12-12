@@ -96,7 +96,7 @@ Copilot will walk you through a short Q&A covering:
 
 If Copilot asks about length, answer:
 
-> "Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000."Copilot writes the configuration to `case-config.yaml` automatically. This file is read by all subsequent steps, so you do not need to edit it manually.
+> "Use the word counts in my assignment: Main Case 1,500 to 3,000 words, Technical Supplement 500 to 1,500, Additional Sources 3,000 to 5,000. "Copilot writes the configuration to `case-config.yaml` automatically. This file is read by all subsequent steps, so you do not need to edit it manually.
 
 Then tell Copilot the Teaching Note is optional. The starter kit treats the Teaching Note as required unless you tell it otherwise. This assignment requires three documents. After setup finishes, say:
 
