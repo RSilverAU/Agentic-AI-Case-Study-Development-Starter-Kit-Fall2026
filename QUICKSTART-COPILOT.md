@@ -130,6 +130,8 @@ Copilot evaluates depth, breadth, and reliability and gives you a **go/no-go** s
 
 ## Step 7: Write Your Case Study Documents
 
+NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATION_PLEDGE.md before you submit.
+
 Create the three required documents **in this order**. Each builds on the previous.
 
 > **Note**: The starter kit supports four documents (including a Teaching Note). This assignment requires three: Additional Sources, Main Case, and Technical Supplement. You do not need to produce the Teaching Note.
