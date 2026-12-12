@@ -226,7 +226,7 @@ Then export each document from your word processor or markdown editor to PDF. Sa
 
 ## Step 11: Make Your Repository Public and Submit
 
-NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATION_PLEDGE.md before you submit.
+NOTE: Please commit VERIFICATION_PLEDGE.md before you submit.
 
 **Make your repo public** (required for submission):
 
@@ -236,7 +236,7 @@ NOTE: Read READING_A_CASE.md before drafting, and complete and commit VERIFICATI
 4. Click **Change repository visibility → Make public**.
 5. Confirm.
 
-**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your three required case documents (Main Case, Technical Supplement, Additional Sources), and if you choose to submit it, the (Optional) Teaching Note — combined into one PDF or separate files), and a link to your public GitHub repository.
+**Submit to Canvas**: See the **Assignment Instructions PDF** on Canvas for the complete deliverables list and file-naming requirements. In brief, you will submit your two-page report (PDF), PDF export(s) of your three required case documents (Main Case, Technical Supplement, Additional Sources), and if you choose to submit it, the (Optional) Teaching Note — all combined into one PDF or separate files, and a link to your public GitHub repository.
 
 ---
 
